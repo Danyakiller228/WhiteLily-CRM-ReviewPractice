@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "WhiteLily.CRM.Practice": {
+      "commandName": "Project"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}
